@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+numpy
+pandas
+torch
+SQLAlchemy
+sqlalchemy
+alembic
+psycopg2
