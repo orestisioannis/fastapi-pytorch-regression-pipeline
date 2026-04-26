@@ -7,3 +7,5 @@ SQLAlchemy
 sqlalchemy
 alembic
 psycopg2
+pydantic
+datasets

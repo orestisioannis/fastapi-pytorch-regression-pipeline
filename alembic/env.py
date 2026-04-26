@@ -9,8 +9,10 @@ import sys
 from alembic import context
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(__file__)), "api"))
 
-from api.db import Base, DATABASE_URL
+from db import Base, DATABASE_URL
+import models
 
 
 
